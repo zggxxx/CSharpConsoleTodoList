@@ -59,6 +59,7 @@ namespace Step1_Calendar
 		private const string MSG_WELCOME_TODAY = "今日代办：";
 		private const string MSG_INFO_RESTART = "开始重置...";
 		private const string MSG_LINE_SP = "==========";
+		private const string MSG_TEST = "这是一条测试信息";
 
 		////命令参数
 		//private static readonly Dictionary<string, Type> _listParams = new Dictionary<string, Type> {
@@ -134,6 +135,9 @@ namespace Step1_Calendar
 								break;
 							case CommandTypeEnum.Query:
 								QueryCalendar(userInput);
+								break;
+							case CommandTypeEnum.Test:
+								Test(userInput);
 								break;
 							case CommandTypeEnum.None:
 							default:
@@ -578,6 +582,10 @@ namespace Step1_Calendar
 				throw new Exception(MSG_ERROR_INIT,ex);
 			}
 		}
+		private static void Test(UserInput userInput) 
+		{
+			PrintInfo(MSG_TEST);
+		}
 		private static string ReadParamInput()
 		{
 			string input = Console.ReadLine();
@@ -659,6 +667,7 @@ namespace Step1_Calendar
 		Delete,
 		Edit,
 		Query,
+		Test,
 		None
 	}
 	public sealed class ExitCommandException : Exception
@@ -812,6 +821,7 @@ namespace Step1_Calendar
 		public const string CMD_DELETE = "del";
 		public const string CMD_EDIT = "edit";
 		public const string CMD_QUERY = "query";
+		public const string CMD_TEST = "test";
 		public const string CMD_EXIT = "exit";
 		// 参数
 		public const string P_ST = "-st";
@@ -856,6 +866,9 @@ namespace Step1_Calendar
 					break;
 				case CMD_QUERY:
 					userInput.CommandType = CommandTypeEnum.Query;
+					break;
+				case CMD_TEST:
+					userInput.CommandType = CommandTypeEnum.Test;
 					break;
 				case CMD_EXIT:
 					throw new ExitCommandException();
