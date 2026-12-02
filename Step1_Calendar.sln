@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37710.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Step1_Calendar", "Step1_Calendar\Step1_Calendar.csproj", "{7D58AA2A-EBC4-48B2-BCFA-6387B5166680}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TestProject2", "TestProject2\TestProject2.csproj", "{4F03DFAC-692C-47C0-8E98-562CFB972FEB}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{7D58AA2A-EBC4-48B2-BCFA-6387B5166680}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7D58AA2A-EBC4-48B2-BCFA-6387B5166680}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7D58AA2A-EBC4-48B2-BCFA-6387B5166680}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7D58AA2A-EBC4-48B2-BCFA-6387B5166680}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4F03DFAC-692C-47C0-8E98-562CFB972FEB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4F03DFAC-692C-47C0-8E98-562CFB972FEB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4F03DFAC-692C-47C0-8E98-562CFB972FEB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4F03DFAC-692C-47C0-8E98-562CFB972FEB}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {DF800721-D850-4D1A-99A9-BE9BFE5ABD5E}
+	EndGlobalSection
+EndGlobal
